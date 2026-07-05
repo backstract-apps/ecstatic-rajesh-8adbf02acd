@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: ecstatic-rajesh-8adbf02acd-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: ecstatic-rajesh-8adbf02acd
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
